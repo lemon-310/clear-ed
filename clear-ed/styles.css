@@ -1,0 +1,47 @@
+body { font-family: sans-serif; line-height:1.6; padding: 1em; background:#fafafa; } 
+.site-header, .site-footer { margin-bottom: 1em; padding: 0.5em; border-bottom: 1px solid #ccc; } 
+.site-footer { border-top: 1px solid #ccc; border-bottom: none; text-align: center; font-size: 0.9em; color:#555; } 
+h1 { font-size:1.4em; } h2 { font-size:1.2em; margin-top:1em; }
+/* ======================================== */
+/* 1-E 文化祭サイト | クリアEDページ用 CSS */
+/* 背景画像：夕焼け.jpg */
+/* このファイルと画像は同じフォルダに配置してください */
+/* ======================================== */
+
+/* ===== 背景画像の設定 ===== */
+body {
+  /* 背景画像のパス（「夕焼け.jpg」を指定） */
+  background-image: url("夕焼け.jpg");  /* ← ここを変更する場合は画像ファイル名を入れてください */
+
+  /* 画面全体に広げる設定 */
+  background-size: cover;               /* 画面全体を覆う（入りきらない部分はカットされます） */
+  background-position: center;          /* 中央を基準に表示 */
+  background-repeat: no-repeat;         /* タイル状に繰り返さない */
+
+  /* ページ全体の余白・高さ調整 */
+  margin: 0;                            /* ブラウザのデフォルト余白を消す */
+  min-height: 100vh;                    /* 高さを画面いっぱいにする */
+
+  /* ===== 文字の見た目 ===== */
+  font-family: "Noto Serif JP", serif;  /* 小説風のフォント */
+  color: white;                          /* 文字色を白に設定 */
+  line-height: 1.8;                      /* 行間を少し広めに */
+  padding: 20px;                         /* ページ内の文字の余白 */
+}
+
+/* ===== 文字可読性用オーバーレイ（必要に応じて使用） ===== */
+/* もし文字が背景で読みづらい場合は、この部分のコメントを外して使用 */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;  /* 画面全体に適用 */
+  background: rgba(0, 0, 0, 0.35); /* ← 数値を 0.15〜0.35 で調整可能 */
+  pointer-events: none; /* クリック操作に影響しない */
+  z-index: -1;          /* 背景の下に配置 */
+}
+
+/* ===== ページ内のセクションや段落のカスタマイズ例 ===== */
+/* 必要に応じて追加してください */
+main p {
+  margin-bottom: 1em;  /* 段落ごとに余白を追加 */
+}
